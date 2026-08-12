@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
-import { BookOpen, Play, Settings2, Sparkles } from "lucide-react";
+import { BookOpen, Play, Settings2 } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { LastResultCard } from "@/components/home/last-result-card";
@@ -17,7 +17,6 @@ export function HomeHero() {
         </motion.div>
       </motion.div>
       <motion.div className="hero-copy" initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.45, delay: 0.1 }}>
-        <div className="hero-kicker"><Sparkles size={16} /> 52 países para dominar</div>
         <h1>GEO MASTER<span aria-hidden="true">★</span></h1>
         <p className="hero-tagline">Aprende jugando. Domina los países.</p>
         <p className="hero-description">Pon a prueba banderas, capitales, regiones y ciudades en sesiones rápidas con respuesta inmediata.</p>
